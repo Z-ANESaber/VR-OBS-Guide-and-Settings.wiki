@@ -1,6 +1,3 @@
-> [!NOTE]  
-> This page and the whole wiki is still a work in progress.
-
 To get started let's look at the software I'm going to use:
 # Software mentioned
 ## Required
