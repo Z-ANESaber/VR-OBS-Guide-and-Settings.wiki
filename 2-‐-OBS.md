@@ -68,7 +68,7 @@ For streaming these are the settings that I liked to use.
 
 > [!NOTE]  
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
-> Alternatives are shown further below.
+> Alternatives are shown [here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#oh-no-i-dont-have-av1nvenc).
 
 ## Recording settings
 <br><br>
@@ -77,7 +77,7 @@ For streaming these are the settings that I liked to use.
 
 > [!NOTE]  
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
-> Alternatives are shown further below.
+> Alternatives are shown [here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#oh-no-i-dont-have-av1nvenc).
 
 ## So what do all of these settings mean?
 | Option | What it does    |
