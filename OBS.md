@@ -60,11 +60,21 @@ They call it advanced but it's really not that difficult.
 
 ## Output
 Now we're getting into the juicy stuff.
+### Streaming settings
 First up make sure **"Output Mode"** on the very top is set to **Advanced**
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/85e92d9a-aa4d-41e3-a83d-0da5638ded30"></img>
 <br><br>
 For streaming these are the settings that I liked to use.
+
+> [!NOTE]  
+> For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
+> Alternatives are shown further below.
+
+### Recording settings
+<br><br>
+<img height=700 src="https://github.com/user-attachments/assets/aeb5cc5e-53bb-46eb-818a-820faa0810f4"></img>
+<br><br>
 
 > [!NOTE]  
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
@@ -80,9 +90,11 @@ For streaming these are the settings that I liked to use.
 | Rate Control		        | The way the bitrate will be handled. There's **CBR (Constant BitRate)** means the bitrate will be locked and won't change. **VBR (Variable BitRate)** will fluctuate between the lowest and highest number you enter. **CQP (Constant Quality Priority)** will change the bitrate in the background but it will have a constant quality level. And **lossless** means there is no compression and it just has the quality straight from your game.|   
 | Keyframe Interval| This adds a delay for OBS sending out keyframe information. Setting it to 2 for example means it takes at most 2 seconds for the viewers to see what is happening. |    
 | Preset | Presets for how much the CPU will be stressed during recording/streaming. Fastest means least pressure on the CPU but worst quality and you can imagine what the rest means.|   
-| Tuning | High quality looks better but might add latency to your inputs. If your PC isn't powerful enough you can go with Low Latency or Ultra Low latency mode. |   
+| Tuning | **High quality** looks better but might add latency to your inputs. If your PC isn't powerful enough you can go with **Low Latency** or U**ltra Low latency** mode. |   
 | Multipass Mode| **Single pass** means each frame will be recorded once. **Two passes** means each frame will be rendered twice. Once in full quality and the other will be overlayed in either quarter resolution or full resolution. So you will basically have 2 frames overlayed for better looks. From my testing there was no significant difference between full resolution and quarter resolution two passes mode |    
 | Max B-Frames| B-Frames exist to improve visual quality and reduce file size. A B-Frame encodes each frame by predicting how it should look by checking the previous and the next frame. Very technical but increasing this will just cause heavy performance drops so I would say keep it at 2  |   
 | Look-ahead| This decides how many B-Frames your video needs by itself. If this setting is off then it will use the amount you put in the "Max B-Frames" option. |    
 | Psycho Visual Tuning | Does some under-the-hood changes to your encoder to look better but with higher GPU-Usage |    
 | GPU | Some people have multiple GPUs so this is where you set which to use for recordings. If you only have one GPU keep it at 0. |    
+
+
