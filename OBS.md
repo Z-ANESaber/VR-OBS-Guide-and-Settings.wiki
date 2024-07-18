@@ -71,22 +71,18 @@ For streaming these are the settings that I liked to use.
 > Alternatives are shown further below.
 
 ### So what do all of these settings mean?
-Audio Encoder - Can't be changed anyways so no need for trying
-
-
 | Option | What it does    |
 | ------------- |:-------------:| 
 | Audio Encoder        | Can't be changed in Streaming mode anyways. Encoding means how the signal is perceived. You have your input and it has to be converted in order to be used by obs. There are different ways of doing that and each encoder does it differently. Some sound better, some worse and some are more compatible than others. **FFMPEG AAC** is compatible with pretty much everything nowadays and sounds pretty good too so I would suggest using that.
-| Video Encoder		    | Same thing as the audio encoder just for videos. Some encoders look better, some use less space than others and some are more compatible with platforms than others. If you need the highest level of **compatibility **I would suggest **H.264**. Do keep in mind this gives you worse looking videos overall. If all you care about is video quality then **H.265 (Also known as HEVC)** is a good option for everyone and **AV1** is the best in my opinion as long as your hardware supports it. **DO NOT CHOOSE AOM OR SVT AV1!** Also keep in mind if you choose an encoder that isn't supported by the platform or software you want to use it in you can use [Handbrake](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/Introduction#optional) to transcode the video to a different encoder  |   
+| Video Encoder		    | Same thing as the audio encoder just for videos. Some encoders look better, some use less space than others and some are more compatible with platforms than others. If you need the highest level of **compatibility **I would suggest **H.264**. Do keep in mind this gives you worse looking videos overall. If all you care about is video quality then **H.265 (Also known as HEVC)** is a good option for everyone and **AV1** is the best in my opinion as long as your hardware supports it. **DO NOT CHOOSE AOM OR SVT AV1!** Also keep in mind if you choose an encoder that isn't supported by the platform or software you want to use it in you can use [Handbrake](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/Introduction#optional) to transcode the video to a different encoder. If you want to see the differences between encoders you can check out [this video.](https://www.youtube.com/watch?v=QI1ZBlRcAcg)  |   
 | Rescale Output	   | Rescales the video/stream into a different output resolution if you want that. Example: You record your stream in 4k but you want the actual stream to be in 1080p so you put your base resolution to 4k and set the rescale output to 1080p. For choosing the modes I would suggest [this video](https://www.youtube.com/watch?v=_0PxQSzl0OQ) to help you |   
 | Bitrate    | How many kbits your video/stream will produce every second. The higher the number the bigger the file size/internet usage will be but the better it will look up to a certain point. Twitch recommends 6000kbits for 1080p and YouTube recommends 35.000kbits for 4k streams.|    
 | Rate Control		        | The way the bitrate will be handled. There's **CBR (Constant BitRate)** means the bitrate will be locked and won't change. **VBR (Variable BitRate)** will fluctuate between the lowest and highest number you enter. **CQP (Constant Quality Priority)** will change the bitrate in the background but it will have a constant quality level. And **lossless** means there is no compression and it just has the quality straight from your game.|   
-| Keyframe Interval| 60		    |    
-| Preset | 60		    |   
-| Tuning | 60		    |   
-| Multipass Mode| 60		    |    
-| Profile | 60		    |    
-| Look-ahead| 60		    |    
-| Psycho Visual Tuning | 60		    |    
-| GPU | 60		    |    
-| Max B-Frames| 60		    |   
+| Keyframe Interval| This adds a delay for OBS sending out keyframe information. Setting it to 2 for example means it takes at most 2 seconds for the viewers to see what is happening. |    
+| Preset | Presets for how much the CPU will be stressed during recording/streaming. Fastest means least pressure on the CPU but worst quality and you can imagine what the rest means.|   
+| Tuning | High quality looks better but might add latency to your inputs. If your PC isn't powerful enough you can go with Low Latency or Ultra Low latency mode. |   
+| Multipass Mode| **Single pass** means each frame will be recorded once. **Two passes** means each frame will be rendered twice. Once in full quality and the other will be overlayed in either quarter resolution or full resolution. So you will basically have 2 frames overlayed for better looks. From my testing there was no significant difference between full resolution and quarter resolution two passes mode |    
+| Max B-Frames| B-Frames exist to improve visual quality and reduce file size. A B-Frame encodes each frame by predicting how it should look by checking the previous and the next frame. Very technical but increasing this will just cause heavy performance drops so I would say keep it at 2  |   
+| Look-ahead| This decides how many B-Frames your video needs by itself. If this setting is off then it will use the amount you put in the "Max B-Frames" option. |    
+| Psycho Visual Tuning | Does some under-the-hood changes to your encoder to look better but with higher GPU-Usage |    
+| GPU | Some people have multiple GPUs so this is where you set which to use for recordings. If you only have one GPU keep it at 0. |    
