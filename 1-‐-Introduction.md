@@ -11,7 +11,7 @@ All of these are free and open source.
 | [Voukoder](https://www.voukoder.org/) | Export plugin with AV1 support (for Premiere Pro/Vegas Pro/Davinci Resolve/After Effects)      |   [4](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/4-(Optional)-%E2%80%90-Voukoder)		 | 
 | [Flowframes](https://github.com/n00mkrad/flowframes)   | Changing 30 FPS footage to 60 FPS |    [5](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/5-(Optional)-%E2%80%90-Flowframes)	 | 
 
-
-
 Explanations for why you might want some of these depending on your use case are done on their respective pages.
 
+> [!TIP]
+> If you are new to recording you might want to read the OBS page first and then look at the optional pages.
