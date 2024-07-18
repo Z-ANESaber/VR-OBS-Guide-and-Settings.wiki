@@ -114,11 +114,13 @@ Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can a
 > Those screenshots were taken on Linux using the [Flatpak version of OBS](https://flathub.org/apps/com.obsproject.Studio) with a AMD GPU, so there might be some differences to the Windows version
 
 # Audio
+Work In Progress
 <br><br>
 <img height=400 src="https://github.com/user-attachments/assets/0bb838f5-44ea-491f-b61c-f6c06aabb005"></img>
 <br><br>
 
 # Video
+Work In Progress
 <br><br>
 <img height=200 src="https://github.com/user-attachments/assets/78de29d7-e5d9-4dc0-a691-691054f6f49d"></img>
 <br><br>
