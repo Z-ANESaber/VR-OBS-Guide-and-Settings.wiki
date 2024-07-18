@@ -98,4 +98,30 @@ For streaming these are the settings that I liked to use.
 | Psycho Visual Tuning | Does some under-the-hood changes to your encoder to look better but with higher GPU-Usage |    
 | GPU | Some people have multiple GPUs so this is where you set which to use for recordings. If you only have one GPU keep it at 0. |    
 
+This was extremely technical but don't worry that was the first and last time.
 
+### Oh no, I don't have AV1/NVENC
+Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
+
+<br><br>
+<img height=700 src="https://github.com/user-attachments/assets/7e1b2670-628e-42c3-afe1-71c953fe875f"></img>
+<br><br>
+
+<br><br>
+<img height=700 src="https://github.com/user-attachments/assets/53f33a69-d2cf-42bd-bc09-1d684e7ae285"></img>
+<br><br>
+
+> [!NOTE]  
+> Those screenshots were taken on Linux using the [Flatpak version of OBS](https://flathub.org/apps/com.obsproject.Studio) with a AMD GPU, so there might be some differences to the Windows version
+
+## Audio
+
+
+## Video
+
+
+## Hotkeys, Accessibility & Advanced
+Those three tabs are all subjective and don't change anything about the video/stream quality.
+
+> [!CAUTION]
+> The "**Advanced"** tab is called Advanced for a reason so I would leave everything on default there unless you know what you're doing.
