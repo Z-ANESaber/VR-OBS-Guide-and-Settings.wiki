@@ -1,29 +1,28 @@
 > [!NOTE]  
 > This page and the whole wiki is still a work in progress.
 
-# OBS Settings
 So first up you click on the button labelled **"Settings"** in the bottom right corner. Simple stuff.
 
 From here we can look at every page one by one:
 
-## General
+# General
 For the general tab I changed nothing and the settings here are all just preference and have no impact on video or stream performance. So feel free to have a look and see what you might want.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/659cd590-af75-45db-9ff8-e2c99a0c1876"></img>
 
 
-## Appearance
+# Appearance
 That's just the look of the OBS interface. You can install [custom themes](https://obsproject.com/forum/resources/categories/themes.10/) made by the community.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/69d35409-bac7-419c-929f-0dcaece3fe16"></img>
 
-## Stream
+# Stream
 If you plan on streaming this is the place to go. On the top choose the website you want to stream on (e.g. Twitch, Youtube, ...)
 Below you can choose how you want to connect OBS to your channel. Either using the recommended way of linking your account or using your stream key.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/c96684d7-3888-4e6e-b482-c5225a05dd8a"></img>
 
-### Connect Account
+## Connect Account
 > [!NOTE]  
 > This option also let's you add chat windows in OBS, Alerts and much more.
 
@@ -35,7 +34,7 @@ Below you can choose how you want to connect OBS to your channel. Either using t
 3. Once that is done **click apply** in OBS in the bottom right corner.
 4. Done
 
-### Using the stream key
+## Using the stream key
 They call it advanced but it's really not that difficult.
 1. Choose the option **"Use Stream Key"**
 <br><br>
@@ -58,9 +57,9 @@ They call it advanced but it's really not that difficult.
 <br><br>
 3. Paste the stream key into obs and **hit apply**
 
-## Output
+# Output
 Now we're getting into the juicy stuff.
-### Streaming settings
+## Streaming settings
 First up make sure **"Output Mode"** on the very top is set to **Advanced**
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/85e92d9a-aa4d-41e3-a83d-0da5638ded30"></img>
@@ -71,7 +70,7 @@ For streaming these are the settings that I liked to use.
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
 > Alternatives are shown further below.
 
-### Recording settings
+## Recording settings
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/aeb5cc5e-53bb-46eb-818a-820faa0810f4"></img>
 <br><br>
@@ -80,7 +79,7 @@ For streaming these are the settings that I liked to use.
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
 > Alternatives are shown further below.
 
-### So what do all of these settings mean?
+## So what do all of these settings mean?
 | Option | What it does    |
 | ------------- |:-------------:| 
 | Audio Encoder        | Can't be changed in Streaming mode anyways. Encoding means how the signal is perceived. You have your input and it has to be converted in order to be used by obs. There are different ways of doing that and each encoder does it differently. Some sound better, some worse and some are more compatible than others. **FFMPEG AAC** is compatible with pretty much everything nowadays and sounds pretty good too so I would suggest using that.
@@ -100,7 +99,7 @@ For streaming these are the settings that I liked to use.
 
 This was extremely technical but don't worry that was the first and last time.
 
-### Oh no, I don't have AV1/NVENC
+## Oh no, I don't have AV1/NVENC
 Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
 
 <br><br>
@@ -114,13 +113,13 @@ Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can a
 > [!NOTE]  
 > Those screenshots were taken on Linux using the [Flatpak version of OBS](https://flathub.org/apps/com.obsproject.Studio) with a AMD GPU, so there might be some differences to the Windows version
 
-## Audio
+# Audio
 
 
-## Video
+# Video
 
 
-## Hotkeys, Accessibility & Advanced
+# Hotkeys, Accessibility & Advanced
 Those three tabs are all subjective and don't change anything about the video/stream quality.
 
 > [!CAUTION]
