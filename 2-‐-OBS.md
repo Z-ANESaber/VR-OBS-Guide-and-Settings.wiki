@@ -80,6 +80,7 @@ For streaming these are the settings that I liked to use.
 > Alternatives are shown [here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#oh-no-i-dont-have-av1nvenc).
 
 ## So what do all of these settings mean?
+Buckle up, this is getting really technical
 | Option | What it does    |
 | ------------- |:-------------:| 
 | Audio Encoder        | Can't be changed in Streaming mode anyways. Encoding means how the signal is perceived. You have your input and it has to be converted in order to be used by obs. There are different ways of doing that and each encoder does it differently. Some sound better, some worse and some are more compatible than others. **FFMPEG AAC** is compatible with pretty much everything nowadays and sounds pretty good too so I would suggest using that.
@@ -96,8 +97,6 @@ For streaming these are the settings that I liked to use.
 | Look-ahead| This decides how many B-Frames your video needs by itself. If this setting is off then it will use the amount you put in the "Max B-Frames" option. |    
 | Psycho Visual Tuning | Does some under-the-hood changes to your encoder to look better but with higher GPU-Usage |    
 | GPU | Some people have multiple GPUs so this is where you set which to use for recordings. If you only have one GPU keep it at 0. |    
-
-This was extremely technical but don't worry that was the first and last time.
 
 ## Oh no, I don't have AV1/NVENC
 Don't worry. Whether you use a older NVIDIA GPU or a AMD GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
