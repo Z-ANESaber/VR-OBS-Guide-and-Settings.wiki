@@ -130,3 +130,8 @@ Those three tabs are all subjective and don't change anything about the video/st
 
 > [!CAUTION]
 > The "**Advanced"** tab is called Advanced for a reason so I would leave everything on default there unless you know what you're doing.
+
+# Next (optional) page
+So that's all you should know about recording in OBS. Now if you want you can check out the next pages where I go over some optional software you can use to further improve your video quality (no streaming this time, only recordings sorry) depending on your use case.
+
+Handbrake Chapter
