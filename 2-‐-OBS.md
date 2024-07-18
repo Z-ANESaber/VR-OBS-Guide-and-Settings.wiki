@@ -134,4 +134,4 @@ Those three tabs are all subjective and don't change anything about the video/st
 # Next (optional) page
 So that's all you should know about recording in OBS. Now if you want you can check out the next pages where I go over some optional software you can use to further improve your video quality (no streaming this time, only recordings sorry) depending on your use case.
 
-Handbrake Chapter
+**[Next page](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/3-(Optional)-%E2%80%90-Handbrake)**
