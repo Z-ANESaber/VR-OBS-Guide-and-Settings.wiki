@@ -100,7 +100,7 @@ For streaming these are the settings that I liked to use.
 This was extremely technical but don't worry that was the first and last time.
 
 ## Oh no, I don't have AV1/NVENC
-Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
+Don't worry. Whether you use a older NVIDIA GPU or a AMD GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
 
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/7e1b2670-628e-42c3-afe1-71c953fe875f"></img>
