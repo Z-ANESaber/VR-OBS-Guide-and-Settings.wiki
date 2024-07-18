@@ -115,12 +115,12 @@ Don't worry. Whether you use a older NVIDIA GPU or a AMD or Intel GPU, you can a
 
 # Audio
 <br><br>
-<img height=700 src="https://github.com/user-attachments/assets/0bb838f5-44ea-491f-b61c-f6c06aabb005"></img>
+<img height=400 src="https://github.com/user-attachments/assets/0bb838f5-44ea-491f-b61c-f6c06aabb005"></img>
 <br><br>
 
 # Video
 <br><br>
-<img height=700 src="https://github.com/user-attachments/assets/78de29d7-e5d9-4dc0-a691-691054f6f49d"></img>
+<img height=200 src="https://github.com/user-attachments/assets/78de29d7-e5d9-4dc0-a691-691054f6f49d"></img>
 <br><br>
 
 # Hotkeys, Accessibility & Advanced
