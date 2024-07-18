@@ -6,7 +6,7 @@ So first up you click on the button labelled **"Settings"** in the bottom right 
 From here we can look at every page one by one:
 
 # General
-For the general tab I changed nothing and the settings here are all just preference and have no impact on video or stream performance. So feel free to have a look and see what you might want.
+For the **"General"** tab I changed nothing and the settings here are all just preference and have no impact on video or stream performance. So feel free to have a look and see what you might want.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/659cd590-af75-45db-9ff8-e2c99a0c1876"></img>
 
