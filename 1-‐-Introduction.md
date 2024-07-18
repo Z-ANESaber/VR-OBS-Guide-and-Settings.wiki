@@ -4,9 +4,11 @@ To get started let's look at the software I'm going to use:
 - Screen recording - OBS ([GitHub](https://github.com/obsproject/obs-studio) / [Website](https://obsproject.com/))
 
 ## Optional:
-- Transcoding software - Handbrake ([GitHub ](https://github.com/HandBrake/HandBrake) / [Website](https://handbrake.fr/))
-- Export plugin (Premiere Pro/Vegas Pro/Davinci Resolve/After Effects - Voukoder ([Website](https://www.voukoder.org/))
-- Changing 30 FPS footage to 60 fps - Flowframes ([itch.io](https://nmkd.itch.io/flowframes) / [GitHub](https://github.com/n00mkrad/flowframes))
+| Name | What it does| Page | 
+| ------------- |:-------------:| -----:| 
+| Handbrake        | Transcoding software (changing the encoding of the video) | [3](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/3-(Optional)-%E2%80%90-Handbrake)     | 
+| Voukoder | Export plugin with AV1 support (for Premiere Pro/Vegas Pro/Davinci Resolve/After Effects)      |   [4](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/4-(Optional)-%E2%80%90-Voukoder)		 | 
+| Flowframes   | Changing 30 FPS footage to 60 FPS |    [5](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/5-(Optional)-%E2%80%90-Flowframes)	 | 
 
-Explanations for why you might want some of these depending on your use case will be done in their respective chapters.
+Explanations for why you might want some of these depending on your use case are done on their respective pages.
 
