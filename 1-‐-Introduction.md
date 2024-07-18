@@ -13,7 +13,9 @@ All of these are free and open source.
 
 Explanations for why you might want some of these depending on your use case are done on their respective pages.
 
-[Next page](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS)
-
 > [!TIP]
 > If you are new to recording you might want to read the OBS page first and then look at the optional pages.
+
+<br>
+
+[Next page](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS)
