@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This page and the whole wiki is still a work in progress.
+
 # OBS Settings
 So first up you click on the button labelled **"Settings"** in the bottom right corner. Simple stuff.
 
