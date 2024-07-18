@@ -18,4 +18,4 @@ Explanations for why you might want some of these depending on your use case are
 
 <br>
 
-### ## **[Next page](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS)**
+ **[Next page](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS)**
