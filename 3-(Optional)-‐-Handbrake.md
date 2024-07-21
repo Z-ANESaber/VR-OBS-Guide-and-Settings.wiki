@@ -1,6 +1,3 @@
-> [!NOTE]  
-> This page and the whole wiki is still a work in progress.
-
 # Why would you want to use this?
 Let's say you are recording with either the **H.265(HEVC)** or **AV1** video codec. Or maybe you are using the **mkv** file container instead of mp4. In both of those cases you are probably going to run into compatibility issues with your editing software or the platform you want to post on. <br><br>
 In those cases Handbrake can be really handy as you can just throw your video into the software and start changing the codecs, containers, compressions and much more. This process is called **Transcoding**.
