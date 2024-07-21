@@ -33,7 +33,13 @@ Same thing here. Just do that kind of stuff in an editing program.
 <img height=350 src="https://github.com/user-attachments/assets/68cb07d7-17e8-43a9-9156-ff05e32cfbcb"></img>
 <br><br>
 
-
+| Option | What it does    |
+| ------------- |:-------------:| 
+| Video Encoder | [Read this to learn more about it](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean)  |
+| Framerate | Frames that go by every second. Make sure it is a constant framerate  |
+| Encoder Preset | The slower the encoder works the better it looks. But also more performance lost.  |
+| Encoder Profile | Same thing. Higher is better but takes more performance. |
+| Constant Quality | The lower the number the better it looks. But also higher file sizes. [Check the "Rate Control" section here to learn more.](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean) |
 
 ## Audio Tab
 <img height=150 src="https://github.com/user-attachments/assets/683b033a-7239-4971-860a-406b44f86de2"></img>
