@@ -3,7 +3,7 @@ To get started let's look at the software I'm going to use:
 ## Required
 - Screen recording - OBS ([GitHub](https://github.com/obsproject/obs-studio) / [Website](https://obsproject.com/))
 
-## Optional:
+## Optional
 All of these are free and open source.
 | Name | What it does| Page | 
 | ------------- |:-------------:| -----:| 
