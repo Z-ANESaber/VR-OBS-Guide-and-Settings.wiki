@@ -44,7 +44,7 @@ Same thing here. Just do that kind of stuff in an editing program.
 ## Audio Tab
 <img height=150 src="https://github.com/user-attachments/assets/683b033a-7239-4971-860a-406b44f86de2"></img>
 <br><br>
-
+Here I leave everything default except the Bitrate, which I max out fully for the best audio quality. You can add **"Gain"** if you want to, which makes the audio louder if it is otherwise too quiet. But again I would just do that in an editing software.
 
 
 
