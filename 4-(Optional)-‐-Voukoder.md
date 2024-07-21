@@ -1,6 +1,3 @@
-> [!NOTE]  
-> This page and the whole wiki is still a work in progress.
-
 # Why would you want to use this?
 Do your videos take extremely long to export in your editing software? Is your PC capable of encoding AV1 and you would like to export your video with that but your editing software isn't compatible with AV1? Is your Graphics Card way more powerful than your CPU?
 <br><br>
@@ -27,6 +24,7 @@ At the "Video" section you can click on "Options" and here you will find all of 
 <img height=550 src="https://github.com/user-attachments/assets/877dcde9-ce1f-4d0e-ab62-e468f79cb061"></img>
 <br><br>
 For information about what these settings do check [here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean).
-
-
+<br><br>
+The same thing also applies for the **"Audio"** and **"Output"** sections so for more information on those check the previous pages, specifically <br>
+[the Audio Part](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#audio) and [the Output part](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#audio)
 
