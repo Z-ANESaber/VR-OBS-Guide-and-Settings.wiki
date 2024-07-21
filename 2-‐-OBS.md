@@ -119,10 +119,42 @@ The only really important option here is the **Sample rate**. Just use the highe
 With the options below you can change microphone devices and output devices or fully disable them.
 
 # Video
-Work In Progress
 <br><br>
 <img height=200 src="https://github.com/user-attachments/assets/78de29d7-e5d9-4dc0-a691-691054f6f49d"></img>
 <br><br>
+
+Here you can either use your monitor's resolution (which will be done automatically in most cases). <br>
+Or you can choose a different one.
+<br><br>
+The **base resolution** is the input resolution that obs uses. So if your monitor is 4K then the input will be 4K as it is recording a 4K window.
+You can also manually change it to 4K if you want, even when your monitor isn't that high resolution. Just beware that you will have bigger file sizes and more performance lost from going higher up.
+<br><br>
+I would suggest going with at least 1920x1080 because everything lower than that just looks noticeably worse on any recent monitors or TVs.
+<br><br>
+Here are the most used resolutions nowadays if you need them:
+
+| Name | Resolution    |
+| ------------- |:-------------:| 
+| 4K / UHD        | 3840 x 2160 |
+| 1440p        | 2560 x 1440 |
+| 1080p       | 1920 x 1080 |
+
+<br>
+
+For the **FPS (Frames Per Second)** I picked 120 for my screen recordings. From my testing I have found that using 120 FPS and then later exporting and uploading the video at 60 FPS adds some more smoothness to the video rather than going with 60 FPS upfront. This effect isn't for everyone however so it would be good to test it yourself [(look at the sample footage for more details)](https://www.youtube.com/playlist?list=PLHbZJONuiKlZSSRF4Cr73jEdvhhe5ipLM)
+<br><br>
+> [!NOTE]  
+> Using 120 FPS also doubles your file size compared to 60 FPS and puts heavier load onto your system.
+
+<br>
+
+| FPS | Usage |
+| ------------- |:-------------:| 
+| 120 or higher | Having the option of adding slowmotion later on |
+| 60 | Gaming |
+| 30 | Real camera footage |
+| 24 | Cinematic video  |
+
 
 # Hotkeys, Accessibility & Advanced
 Those three tabs are all subjective and don't change anything about the video/stream quality.
