@@ -1,6 +1,3 @@
-> [!NOTE]  
-> This page and the whole wiki is still a work in progress.
-
 So first up you click on the button labelled **"Settings"** in the bottom right corner. Simple stuff.
 
 From here we can look at every page one by one:
@@ -113,10 +110,13 @@ Don't worry. Whether you use a older NVIDIA GPU or a AMD GPU, you can always get
 > Those screenshots were taken on Linux using the [Flatpak version of OBS](https://flathub.org/apps/com.obsproject.Studio) with a AMD GPU, so there might be some differences to the Windows version
 
 # Audio
-Work In Progress
+The audio tab is very straight forward.
 <br><br>
 <img height=400 src="https://github.com/user-attachments/assets/0bb838f5-44ea-491f-b61c-f6c06aabb005"></img>
 <br><br>
+
+The only really important option here is the **Sample rate**. Just use the highest available sample rate for you and that's it.
+With the options below you can change microphone devices and output devices or fully disable them.
 
 # Video
 Work In Progress
