@@ -35,7 +35,7 @@ Same thing here. Just do that kind of stuff in an editing program.
 
 | Option | What it does    |
 | ------------- |:-------------:| 
-| Video Encoder | [Read this to learn more about it](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean)  |
+| Video Encoder | [Read the section called "Video Encoder" here to learn more about it](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean)  |
 | Framerate | Frames that go by every second. Make sure it is a constant framerate  |
 | Encoder Preset | The slower the encoder works the better it looks. But also more performance lost.  |
 | Encoder Profile | Same thing. Higher is better but takes more performance. |
