@@ -2,7 +2,7 @@
 - Do your videos take extremely long to export in your editing software? 
 - Is your PC capable of encoding AV1 and you would like to export your video with that but your editing software isn't compatible with AV1? 
 - Is your Graphics Card way more powerful than your CPU?
-<br><br>
+
 If any of these apply to you then yes, Voukoder would be a good idea.
 
 # Installation
