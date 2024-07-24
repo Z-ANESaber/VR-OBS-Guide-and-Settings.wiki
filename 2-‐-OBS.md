@@ -45,11 +45,11 @@ They call it advanced but it's really not that difficult.
 <br><br>
 **YouTube:**
 <br><br>
-<img height=550 src="https://github.com/user-attachments/assets/721a73d5-fbf9-4f71-b31f-0fe6c7d7faa2"></img>
+<img height=350 src="https://github.com/user-attachments/assets/721a73d5-fbf9-4f71-b31f-0fe6c7d7faa2"></img>
 <br><br>
 **Twitch:**
 <br><br>
-<img height=250 src="https://github.com/user-attachments/assets/659b16e4-6864-478b-bd6f-2b51f113ea04"></img>
+<img height=150 src="https://github.com/user-attachments/assets/659b16e4-6864-478b-bd6f-2b51f113ea04"></img>
 ([Image credits](https://help.twitch.tv/s/article/twitch-stream-key-faq?language=en_US))
 <br><br>
 3. Paste the stream key into obs and **hit apply**
