@@ -28,5 +28,5 @@ At the "Video" section you can click on "Options" and here you will find all of 
 For information about what these settings do check [here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean).
 <br><br>
 The same thing also applies for the **"Audio"** and **"Output"** sections so for more information on those check the previous pages, specifically <br>
-[the section called "Recording Format" here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean)
+[the section called "Recording Format" here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean) and [the audio part.](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#audio)
 
