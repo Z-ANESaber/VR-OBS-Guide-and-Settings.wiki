@@ -14,7 +14,7 @@ Here it is summarizing everything you set in the other tabs.<br>
 
 | Option | What it does    |
 | ------------- |:-------------:| 
-| Format        | Changes file format. MP4 is the most compatible so for transcoding I go with that.  |
+| Format        | Changes file format. MP4 is the most compatible so for transcoding I go with that. [For more information read the section called "Recording Format" here](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#so-what-do-all-of-these-settings-mean)  |
 | Allign A/V Start | A fix for some older players that might not sync up audio and video correctly. Just leave this on just in-case  |
 | iPod 5G Support | Makes your video viewable on an iPod 5G. Do people even watch videos on that?  |
 | Passthru Common Metadata | Metadata allows anyone to look at your videos details. In the case of screen recordings it can be your settings used. For real camera recordings this also includes GPS location so be aware of that.  |
