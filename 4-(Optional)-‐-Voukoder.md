@@ -21,7 +21,7 @@ From there you can configure the export.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/d6419bf4-a9c0-448c-8a58-50ae4ff53591"></img>
 <br><br>
-At the "Video" section you can click on "Options" and here you will find all of the options [you configured in OBS](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#video) too so I just match the settings on that page with the settings I used in OBS.
+At the "Video" section you can click on "Options" and here you will find all of the options [you configured in OBS](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#recording-settings) too so I just match the settings on that page with the settings I used in OBS.
 <br><br>
 <img height=550 src="https://github.com/user-attachments/assets/877dcde9-ce1f-4d0e-ab62-e468f79cb061"></img>
 <br><br>
