@@ -32,6 +32,8 @@ Below you can choose how you want to connect OBS to your channel. Either using t
 4. Done
 
 ## Using the stream key
+> [!NOTE]  
+> This option does not support stream alerts, like subs, donations, follows and so on.
 They call it advanced but it's really not that difficult.
 1. Choose the option **"Use Stream Key"**
 <br><br>
@@ -98,10 +100,12 @@ Buckle up, this is getting really technical
 ## Oh no, I don't have AV1/NVENC
 Don't worry. Whether you use a older NVIDIA GPU or a AMD GPU, you can always get very similar looking videos to AV1 (just with the disadvantage of way bigger file sizes)
 
+### Streaming settings
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/7e1b2670-628e-42c3-afe1-71c953fe875f"></img>
 <br><br>
 
+### Recording settings
 <br><br>
 <img height=700 src="https://github.com/user-attachments/assets/53f33a69-d2cf-42bd-bc09-1d684e7ae285"></img>
 <br><br>
@@ -120,8 +124,9 @@ With the options below you can change microphone devices and output devices or f
 
 # Video
 <br><br>
-<img height=200 src="https://github.com/user-attachments/assets/78de29d7-e5d9-4dc0-a691-691054f6f49d"></img>
+<img height=200 src="https://github.com/user-attachments/assets/81089c18-bdba-468c-a712-d74eb59b8bee"></img>
 <br><br>
+
 
 Here you can either use your monitor's resolution (which will be done automatically in most cases). <br>
 Or you can choose a different one.
@@ -139,12 +144,6 @@ Here are the most used resolutions nowadays if you need them:
 | 1440p        | 2560 x 1440 |
 | 1080p       | 1920 x 1080 |
 
-<br>
-
-For the **FPS (Frames Per Second)** I picked 120 for my screen recordings. From my testing I have found that using 120 FPS and then later exporting and uploading the video at 60 FPS adds some more smoothness to the video rather than going with 60 FPS upfront. This effect isn't for everyone however so it would be good to test it yourself [(look at the sample footage for more details)](https://www.youtube.com/playlist?list=PLHbZJONuiKlZSSRF4Cr73jEdvhhe5ipLM)
-<br><br>
-> [!NOTE]  
-> Using 120 FPS also doubles your file size compared to 60 FPS and puts heavier load onto your system.
 
 <br>
 
@@ -153,8 +152,14 @@ For the **FPS (Frames Per Second)** I picked 120 for my screen recordings. From 
 | 120 or higher | Having the option of adding slowmotion later on |
 | 60 | Gaming |
 | 30 | Real camera footage |
-| 24 | Cinematic video  |
+| 24 | Cinematic video (Not usable for gaming though)  |
 
+> [!NOTE]  
+> Using 120 FPS also doubles your file size compared to 60 FPS and puts heavier load onto your system.
+
+<br>
+
+As for the downscale filter, refer to [this video](https://www.youtube.com/watch?v=_0PxQSzl0OQ) to see which one to use if you are downscaling.
 
 # Hotkeys, Accessibility & Advanced
 Those three tabs are all subjective and don't change anything about the video/stream quality.
