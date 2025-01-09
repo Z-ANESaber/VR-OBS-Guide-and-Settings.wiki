@@ -19,7 +19,7 @@ After installing you should find Voukoder as an option in your rendering/export 
 <br><br>
 From there you can configure the export.
 <br><br>
-<img height=550 src="https://github.com/user-attachments/assets/d6419bf4-a9c0-448c-8a58-50ae4ff53591"></img>
+<img height=450 src="https://github.com/user-attachments/assets/d6419bf4-a9c0-448c-8a58-50ae4ff53591"></img>
 <br><br>
 At the "Video" section you can click on "Options" and here you will find all of the options [you configured in OBS](https://github.com/Z-ANESaber/VR-OBS-Guide-and-Settings/wiki/2-%E2%80%90-OBS#recording-settings) too so I just match the settings on that page with the settings you used in OBS.
 <br><br>
