@@ -57,12 +57,12 @@ They call it advanced but it's really not that difficult.
 3. Paste the stream key into obs and **hit apply**
 
 # Output
-Now we're getting into the juicy stuff.
 ## Streaming settings
 First up make sure **"Output Mode"** on the very top is set to **Advanced**
 <br><br>
-<img height=700 src="https://github.com/user-attachments/assets/85e92d9a-aa4d-41e3-a83d-0da5638ded30"></img>
+<img height=700 src="https://github.com/user-attachments/assets/c19d99a9-d9b1-4981-bf25-40306a5c07ad"></img>
 <br><br>
+
 For streaming these are the settings that I liked to use.
 
 > [!NOTE]  
@@ -71,8 +71,9 @@ For streaming these are the settings that I liked to use.
 
 ## Recording settings
 <br><br>
-<img height=700 src="https://github.com/user-attachments/assets/aeb5cc5e-53bb-46eb-818a-820faa0810f4"></img>
+<img height=700 src="https://github.com/user-attachments/assets/6bb5217b-9da9-4cc7-ad11-35fa8d600072"></img>
 <br><br>
+
 
 > [!NOTE]  
 > For "Video Encoder" you might not have the option "NVIDIA NVENC AV1" and that's normal unless you have a RTX 40-Series GPU.
@@ -158,7 +159,6 @@ Here are the most used resolutions nowadays if you need them:
 > Using 120 FPS also doubles your file size compared to 60 FPS and puts heavier load onto your system.
 
 <br>
-
 As for the downscale filter, refer to [this video](https://www.youtube.com/watch?v=_0PxQSzl0OQ) to see which one to use if you are downscaling.
 
 # Hotkeys, Accessibility & Advanced
